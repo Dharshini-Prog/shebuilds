@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-geometric-dots {
+    background-image: radial-gradient(#003366 1.2px, transparent 1.2px);
+    background-size: 28px 28px;
+  }
+}

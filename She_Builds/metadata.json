@@ -1,0 +1,6 @@
+{
+  "name": "TNTEU Digital",
+  "description": "Official Digital Portal for Tamil Nadu Teachers Education University (TNTEU) and Affiliated Colleges with secure role-based authentication and management dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
